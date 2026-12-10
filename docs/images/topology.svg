@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1b1f24"/></marker></defs>
+<rect width="900" height="640" fill="#fff"/>
+<rect x="30" y="250" width="150" height="100" rx="10" fill="#e0f2f1" stroke="#00796b" stroke-width="2" />
+<text x="105" y="282" text-anchor="middle" font-size="13" font-weight="700" fill="#1b1f24">Admin workstation</text>
+<text x="105" y="302" text-anchor="middle" font-size="11" font-weight="400" fill="#374151">SSH / PowerShell</text>
+<text x="105" y="318" text-anchor="middle" font-size="11" font-weight="400" fill="#374151">SSMS</text>
+<text x="105" y="334" text-anchor="middle" font-size="11" font-weight="400" fill="#374151">Azure Portal</text>
+<rect x="230" y="30" width="420" height="290" rx="18" fill="#ffffff" stroke="#1b1f24" stroke-width="2" />
+<text x="250" y="54" text-anchor="start" font-size="13" font-weight="700" fill="#1b1f24">Resource group · virtual machines</text>
+<rect x="250" y="70" width="380" height="100" rx="10" fill="#f0f7ff" stroke="#1565c0" stroke-width="2" />
+<text x="440" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#1b1f24">Ubuntu VM · MariaDB</text>
+<text x="440" y="115" text-anchor="middle" font-size="11" font-weight="400" fill="#374151">nation database (9 tables)</text>
+<text x="440" y="133" text-anchor="middle" font-size="11" font-weight="400" fill="#374151">SSH port 22</text>
+<text x="440" y="151" text-anchor="middle" font-size="11" font-weight="400" fill="#374151">queries run in the mysql client</text>
+<rect x="250" y="190" width="380" height="110" rx="10" fill="#f0f7ff" stroke="#1565c0" stroke-width="2" />
+<text x="440" y="213" text-anchor="middle" font-size="13" font-weight="700" fill="#1b1f24">Ubuntu VM · SQL Server on Linux</text>
+<text x="440" y="233" text-anchor="middle" font-size="11" font-weight="400" fill="#374151">AdventureWorksLT2019 + AdventureWorks2019</text>
+<text x="440" y="251" text-anchor="middle" font-size="11" font-weight="400" fill="#374151">TCP 1433 allowed by an inbound NSG rule</text>
+<text x="440" y="269" text-anchor="middle" font-size="11" font-weight="400" fill="#374151">devuser · dynamic data masking</text>
+<text x="440" y="287" text-anchor="middle" font-size="11" font-weight="400" fill="#374151">Always Encrypted column</text>
+<rect x="700" y="190" width="170" height="110" rx="10" fill="#ede7f6" stroke="#5e35b1" stroke-width="2" />
+<text x="785" y="218" text-anchor="middle" font-size="13" font-weight="700" fill="#1b1f24">Azure Key Vault</text>
+<text x="785" y="240" text-anchor="middle" font-size="11" font-weight="400" fill="#374151">column master key</text>
+<text x="785" y="258" text-anchor="middle" font-size="11" font-weight="400" fill="#374151">encrypt, decrypt,</text>
+<text x="785" y="274" text-anchor="middle" font-size="11" font-weight="400" fill="#374151">wrap, unwrap, sign, verify</text>
+<rect x="230" y="370" width="420" height="240" rx="18" fill="#ffffff" stroke="#1b1f24" stroke-width="2" />
+<text x="250" y="394" text-anchor="start" font-size="13" font-weight="700" fill="#1b1f24">Azure SQL logical server · primary region</text>
+<path d="M260 428 v30 a45.0 8 0 0 0 90 0 v-30" fill="#1e88e5" stroke="#0d47a1" stroke-width="2"/><ellipse cx="305.0" cy="428" rx="45.0" ry="8" fill="#64b5f6" stroke="#0d47a1" stroke-width="2"/>
+<text x="305.0" y="482" text-anchor="middle" font-size="11" font-weight="600" fill="#1b1f24">proddb-&lt;group&gt;</text>
+<path d="M400 428 v30 a45.0 8 0 0 0 90 0 v-30" fill="#1e88e5" stroke="#0d47a1" stroke-width="2"/><ellipse cx="445.0" cy="428" rx="45.0" ry="8" fill="#64b5f6" stroke="#0d47a1" stroke-width="2"/>
+<text x="445.0" y="482" text-anchor="middle" font-size="11" font-weight="600" fill="#1b1f24">testdb-&lt;group&gt;</text>
+<path d="M540 428 v30 a45.0 8 0 0 0 90 0 v-30" fill="#1e88e5" stroke="#0d47a1" stroke-width="2"/><ellipse cx="585.0" cy="428" rx="45.0" ry="8" fill="#64b5f6" stroke="#0d47a1" stroke-width="2"/>
+<text x="585.0" y="482" text-anchor="middle" font-size="11" font-weight="600" fill="#1b1f24">restored copy</text>
+<text x="440" y="540" text-anchor="middle" font-size="11" font-weight="400" fill="#374151">point-in-time restore · restore of a deleted database</text>
+<text x="440" y="560" text-anchor="middle" font-size="11" font-weight="400" fill="#374151">automatic backups</text>
+<rect x="700" y="370" width="170" height="240" rx="18" fill="#ffffff" stroke="#1b1f24" stroke-width="2" />
+<text x="785" y="394" text-anchor="middle" font-size="13" font-weight="700" fill="#1b1f24">Secondary region</text>
+<text x="785" y="412" text-anchor="middle" font-size="11" font-weight="400" fill="#374151">geo-replica server</text>
+<path d="M740 448 v30 a45.0 8 0 0 0 90 0 v-30" fill="#1e88e5" stroke="#0d47a1" stroke-width="2"/><ellipse cx="785.0" cy="448" rx="45.0" ry="8" fill="#64b5f6" stroke="#0d47a1" stroke-width="2"/>
+<text x="785.0" y="502" text-anchor="middle" font-size="11" font-weight="600" fill="#1b1f24">replica</text>
+<text x="785" y="540" text-anchor="middle" font-size="11" font-weight="400" fill="#374151">forced failover</text>
+<polyline points="180,300 210,300 210,120 250,120" fill="none" stroke="#1b1f24" stroke-width="2" marker-end="url(#a)"/>
+<polyline points="210,300 210,245 250,245" fill="none" stroke="#1b1f24" stroke-width="2" marker-end="url(#a)"/>
+<polyline points="210,300 210,490 230,490" fill="none" stroke="#1b1f24" stroke-width="2" marker-end="url(#a)"/>
+<text x="215" y="108" text-anchor="start" font-size="11" font-weight="400" fill="#374151">SSH 22</text>
+<text x="215" y="236" text-anchor="start" font-size="11" font-weight="400" fill="#374151">1433</text>
+<text x="215" y="480" text-anchor="start" font-size="11" font-weight="400" fill="#374151">1433</text>
+<polyline points="630,245 700,245" fill="none" stroke="#1b1f24" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="665" y="238" text-anchor="middle" font-size="11" font-weight="400" fill="#5e35b1">key</text>
+<polyline points="650,480 700,480" fill="none" stroke="#1b1f24" stroke-width="2" marker-end="url(#a)"/>
+<text x="675" y="470" text-anchor="middle" font-size="10" font-weight="400" fill="#374151">replicates</text>
+</svg>
